@@ -1,3 +1,12 @@
+---
+title: "RRC - Alumni"
+layout: textlay
+excerpt: "RRC Alumni"
+sitemap: false
+permalink: /alumni/
+---
+
+# RRC Alumni
 
 <div style="width:100%; overflow-x:auto;">
 
